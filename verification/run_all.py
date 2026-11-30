@@ -174,5 +174,4 @@ print(f"Finite-population risk checks: {risk_cases}")
 print(f"Ancilla-free N=180 checks [t, weight supports, min probability]: {quadrature_results}")
 print(f"Three sensors: untagged one-erasure QFI 2.25; independent erasures with a protected qubit {iid_information:.12f}")
 
-
 check_unequal_rail_loss()

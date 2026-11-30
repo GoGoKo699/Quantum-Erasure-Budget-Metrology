@@ -34,7 +34,7 @@ John Watrous, *The Theory of Quantum Information*, Cambridge University Press, 2
 
 ## What changes when the rails decay at different rates
 
-Apply the operator-sum representation from §2.2.2 to a diagonal survivor operator with unequal singular values. The vacuum measurement gives a position flag, while the encoded charge difference gives the number of erased ones. The two erased counts now have binomial likelihoods conditional on the total charge. Use the same within-sector tangent readout to attain the resulting posterior-variance bound. [Unequal-loss proof and receiver](../science/unequal-rail-loss.md#converse-and-receiver)
+Apply the operator-sum representation from §2.2.2 to a diagonal survivor operator with unequal singular values. The vacuum measurement gives a position flag, while the encoded charge difference gives the number of erased ones when any sensor survives. The two erased counts now have binomial likelihoods conditional on the total charge. Use the same within-sector tangent readout to attain the resulting posterior-variance bound. [Unequal-loss proof and receiver](../science/unequal-rail-loss.md#converse-and-receiver)
 
 The [model](../science/model.md) fixes the single-exposure protocol, the position flag and the local objective. The [optimal probe](../science/optimal-probe.md) supplies the finite bound and its attaining measurement. The [milestone map](MILESTONES.md) follows these dependencies in order.
 
