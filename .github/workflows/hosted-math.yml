@@ -50,22 +50,30 @@ jobs:
         if: ${{ !cancelled() }}
         run: |
           export NODE_PATH="$RUNNER_TEMP/math-runtime/node_modules"
-          node verification/hosted_math/capture_hosted_math.cjs --root "$GITHUB_WORKSPACE/checked-source" --repository "$GITHUB_REPOSITORY" --revision "$CAPTURE_REVISION" --output "$RUNNER_TEMP/hosted-math-first" || {
-            status=$?
-            if test -f "$RUNNER_TEMP/hosted-math-first/hosted-report.json" && grep -Eq 'HTTP (502|503|504)' "$RUNNER_TEMP/hosted-math-first/hosted-report.json"; then
-            node verification/hosted_math/capture_hosted_math.cjs --root "$GITHUB_WORKSPACE/checked-source" --repository "$GITHUB_REPOSITORY" --revision "$CAPTURE_REVISION" --output "$RUNNER_TEMP/hosted-math" --resume-from "$RUNNER_TEMP/hosted-math-first"
-            else
-              exit "$status"
+          previous=""
+          for attempt in 1 2 3 4 5 6; do
+            output="$RUNNER_TEMP/hosted-math-$attempt"
+            resume=()
+            if [ -n "$previous" ]; then
+              resume=(--resume-from "$previous")
             fi
-          }
+            if node verification/hosted_math/capture_hosted_math.cjs --root "$GITHUB_WORKSPACE/checked-source" --repository "$GITHUB_REPOSITORY" --revision "$CAPTURE_REVISION" --output "$output" "${resume[@]}"; then
+              exit 0
+            fi
+            if ! test -f "$output/hosted-report.json" || ! grep -Eq 'HTTP (502|503|504)' "$output/hosted-report.json"; then
+              exit 1
+            fi
+            previous="$output"
+            sleep 4
+          done
+          exit 1
       - name: Retain the actual captures and comparison reports
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: hosted-math-${{ env.CAPTURE_REVISION }}-${{ github.run_attempt }}
           path: |
-            ${{ runner.temp }}/hosted-math
-            ${{ runner.temp }}/hosted-math-first
+            ${{ runner.temp }}/hosted-math-*
             ${{ runner.temp }}/hosted-probe-readme
             ${{ runner.temp }}/hosted-probe-proof
           if-no-files-found: error
