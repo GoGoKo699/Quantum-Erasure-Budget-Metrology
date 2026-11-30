@@ -20,14 +20,14 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     env:
-      CAPTURE_REVISION: 95ab3e4e134bc57d60f2190aef2dbe9c16b3fbc3
+      CAPTURE_REVISION: 14a4ee70d3eb4efb04cdda537ab4de7cca5799d8
     steps:
       - name: Check out the validation helper source
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
           ref: ${{ github.event.pull_request.head.sha }}
           persist-credentials: false
-      - name: Check out the exact merged scientific source
+      - name: Check out the exact scientific source
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
           ref: ${{ env.CAPTURE_REVISION }}
