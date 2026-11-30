@@ -13,6 +13,7 @@
 - [Optimal probe and readout](science/optimal-probe.md): finite-N local QFI ceiling, beta-binomial Dicke probe, modular syndrome and saturating measurement.
 - [Random count](science/loss-distributions.md): simultaneous optimality at fixed input variance and scalar optimization for a count law.
 - [Protected memory](science/memory.md): necessary dimension for exact saturation and unassisted constructions.
+- [Unequal dual-rail loss](science/unequal-rail-loss.md): exact finite QFI with state-dependent survival, a strict attenuation comparison and a ten-sensor control example.
 
 ## Study and reproduce
 
