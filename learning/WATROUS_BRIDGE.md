@@ -32,5 +32,9 @@ John Watrous, *The Theory of Quantum Information*, Cambridge University Press, 2
 4. Use the qubit symmetric basis from §7.1.1 to choose amplitudes whose weight law is beta-binomial. Its posterior mean equals the affine estimator. Then realize access to the lost count by measuring the difference between the protected residue and the surviving count modulo $`t+1`$. This measurement separates the pure branches while retaining coherence within each branch.
 5. For fixed $`t`$, support the state on separated weights and choose amplitudes by moment matching. The surviving count supports then distinguish the branches directly. The distributional proof and its memory conditions are part of the project's scientific account.
 
+## What changes when the rails decay at different rates
+
+Apply the operator-sum representation from §2.2.2 to a diagonal survivor operator with unequal singular values. The vacuum measurement gives a position flag, while the encoded charge difference gives the number of erased ones. The two erased counts now have binomial likelihoods conditional on the total charge. Use the same within-sector tangent readout to attain the resulting posterior-variance bound. [Unequal-loss proof and receiver](../science/unequal-rail-loss.md#converse-and-receiver)
+
 The [model](../science/model.md) fixes the single-exposure protocol, the position flag and the local objective. The [optimal probe](../science/optimal-probe.md) supplies the finite bound and its attaining measurement. The [milestone map](MILESTONES.md) follows these dependencies in order.
 

@@ -7,6 +7,8 @@ from scipy.optimize import minimize_scalar
 from scipy.special import roots_jacobi
 from scipy.stats import betabinom, binom, hypergeom
 
+from verify_unequal_rail_loss import check as check_unequal_rail_loss
+
 
 def r_value(n, t):
     return t * (n - 1) / (n - t)
@@ -172,3 +174,5 @@ print(f"Finite-population risk checks: {risk_cases}")
 print(f"Ancilla-free N=180 checks [t, weight supports, min probability]: {quadrature_results}")
 print(f"Three sensors: untagged one-erasure QFI 2.25; independent erasures with a protected qubit {iid_information:.12f}")
 
+
+check_unequal_rail_loss()

@@ -19,6 +19,10 @@ For **30 sensors and three erasures**, the protocol with a four-level protected 
 | A fixed number of survivors | If at least two sensors survive, exact attainment requires a protected register whose dimension grows linearly with the initial sensor count. |
 | Three sensors with independent erasures | At loss probability one half, one protected qubit is necessary and sufficient to attain the optimal QFI, approximately 1.77492. |
 
+## Unequal dual-rail loss
+
+When the phase is acquired before a calibrated loss pulse, an aligned dual-rail array can have different survival probabilities in its two logical modes. A protected charge register gives the exact finite sensing optimum for this channel. Equalizing the modes by attenuation has a strict precision cost, and a ten-sensor example shows that the pulse that maximizes worst-case qubit survival can give lower sensing precision than leaving the drive off. [Unequal-loss proof](science/unequal-rail-loss.md) · [Quantum-Dual-Rail-Erasure-Control](https://github.com/GoGoKo699/Quantum-Dual-Rail-Erasure-Control)
+
 ## Read the science
 
 - [Model](science/model.md) defines the parallel phase exposure, location flag and local estimation criterion.
