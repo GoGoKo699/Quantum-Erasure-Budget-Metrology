@@ -1,27 +1,29 @@
 # Quantum Erasure Budget Metrology
 
-> Sharp local Fisher information and an attaining spin probe for parallel phase sensing after flagged loss.
+> Local Fisher information, full-circle risk and the threshold for one probe to achieve both precision goals after flagged loss.
 
 ## Story
 
-- [README](README.md): task, main results, worked numerical case and reproduction.
-- [Science route](science/README.md): how loss refinement, minimax estimation and coherent readout fit together.
-- [Model](science/model.md): parallel phase, arbitrary fixed locations, local operating point and protected memory.
+- [README](README.md) summarizes the task, main results, worked numerical case and reproduction.
+- [Science route](science/README.md) explains how loss refinement, minimax estimation and coherent readout fit together.
+- [Model](science/model.md) defines the parallel phase, arbitrary fixed locations, local operating point and protected memory.
 
 ## Theorems
 
-- [Optimal probe and readout](science/optimal-probe.md): finite-N local QFI ceiling, beta-binomial Dicke probe, modular syndrome and saturating measurement.
-- [Random count](science/loss-distributions.md): simultaneous optimality at fixed input variance and scalar optimization for a count law.
-- [Protected memory](science/memory.md): necessary dimension for exact saturation and unassisted constructions.
-- [Unequal dual-rail loss](science/unequal-rail-loss.md): exact finite QFI with state-dependent survival, a strict attenuation comparison and a ten-sensor control example.
+- [Optimal probe and readout](science/optimal-probe.md) gives the finite-N local QFI ceiling, beta-binomial Dicke probe, modular syndrome and saturating measurement.
+- [Random count](science/loss-distributions.md) covers simultaneous optimality at fixed input variance and scalar optimization for a count law.
+- [Protected memory](science/memory.md) bounds the necessary dimension for exact saturation and unassisted constructions.
+- [Unequal dual-rail loss](science/unequal-rail-loss.md) gives exact finite QFI with state-dependent survival, a strict attenuation comparison and a ten-sensor control example.
+- [Full-circle risk](science/global-phase.md) gives the finite tradeoff, a measurement without a protected tag and an example where the locally optimal probe cannot resolve opposite phases.
+- [Compatibility](science/weak-erasure.md) treats independent loss with fixed expected count. It proves the charge-law constraint on every near-optimal preparation, the strict threshold, rates at exact local optimality, a receiver without protected memory and the best compatible risk coefficient.
 
 ## Study and reproduce
 
-- [Watrous bridge](learning/WATROUS_BRIDGE.md): from states, channels and measurements to the physical receiver.
-- [Milestones](learning/MILESTONES.md): 30 questions through the theory and protocol.
-- [Worked example](learning/WORKED_EXAMPLE.md): four sensors, one erasure, no protected register.
-- [Attribution](references/RELATED_WORK.md): what the antecedents already prove.
-- [Finite checks](verification/README.md): commands and check coverage.
+- [Watrous bridge](learning/WATROUS_BRIDGE.md) leads from states, channels and measurements to the physical receiver.
+- [Milestones](learning/MILESTONES.md) follows 30 questions through the theory and protocol.
+- [Worked example](learning/WORKED_EXAMPLE.md) uses four sensors, one erasure and no protected register.
+- [Attribution](references/RELATED_WORK.md) identifies what the antecedents already prove.
+- [Finite checks](verification/README.md) lists commands and check coverage.
 
-The FI is local to a chosen nominal phase. The protected register is counted by its Hilbert-space dimension. In the converse, granting erased bits only enlarges the available information; the physical readout uses its encoded syndrome and the survivors.
+The QFI concerns a nominal phase. The full-circle criterion is the worst-phase mean squared chord distance. A common preparation can use a different readout for each task. The protected register is counted by its Hilbert-space dimension. In the converse, granting erased bits only enlarges the available information. The tagged receiver reads its encoded syndrome. The untagged receiver can operate on the survivors alone.
 

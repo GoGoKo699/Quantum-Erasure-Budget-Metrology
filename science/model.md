@@ -29,6 +29,12 @@ Local QFI is invariant along this unitary orbit. We specify a measurement attain
 
 The same optimum applies to the budget “at most $`t`$,” since one can ignore additional survivors and loss is phase independent. For $`t=0`$, the GHZ probe attains $`N^2`$. When all sensors are erased, the reference marginal is phase independent and the information is zero. At $`t=N-1`$, product Ramsey probes attain one.
 
+## Local sensitivity and global accuracy
+
+For a preparation chosen before the erasures, the local test may use a nominal phase. The [global test](global-phase.md) must estimate a completely unknown angle using the location flag and the remaining systems. It minimizes the worst-phase expected cost $`4\sin^2((\hat\theta-\theta)/2)`$. Both tests include every trial. A comparison of these goals permits a different final measurement for each task on the same preparation.
+
+With independent loss probability $`\lambda/N`$, the number of erasures has mean $`\lambda`$. The [compatibility theorem](weak-erasure.md) takes the large-array limit at fixed $`\lambda`$ and averages over all count and location outcomes. It compares the local QFI to its optimum for this same loss law.
+
 ## What the receiver measures
 
 The fixed-count protocol encodes the total excitation count modulo $`t+1`$ in the protected register. The receiver measures the difference between this residue and the survivor count modulo the same integer. This reads the erased excitation count as a syndrome and preserves the survivor superposition in that sector. A phase-sensitive measurement within the sector then uses the remaining coherence. The preparation and joint measurement use ideal parameter-independent gates; hardware noise and gate-depth optimization are separate questions.

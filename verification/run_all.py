@@ -8,6 +8,7 @@ from scipy.special import roots_jacobi
 from scipy.stats import betabinom, binom, hypergeom
 
 from verify_unequal_rail_loss import check as check_unequal_rail_loss
+from verify_global import check as check_global
 
 
 def r_value(n, t):
@@ -175,3 +176,4 @@ print(f"Ancilla-free N=180 checks [t, weight supports, min probability]: {quadra
 print(f"Three sensors: untagged one-erasure QFI 2.25; independent erasures with a protected qubit {iid_information:.12f}")
 
 check_unequal_rail_loss()
+check_global()
