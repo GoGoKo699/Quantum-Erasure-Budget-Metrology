@@ -45,4 +45,6 @@ For every supported count strictly between zero and $`N`$, the posterior mean $`
 
 If any $`p_t\gt 0`$ for $`1\le t\lt N`$, the objective is strictly concave because $`f_t''(v)=-2r_t/[1+(r_t-1)v]^3\lt 0`$. The one-dimensional optimum is an endpoint or the unique derivative root. In particular the two-extreme-charge probe is optimal exactly when $`p_0\ge\sum_{t=1}^{N-1}p_t/r_t`$, as follows from the left derivative at $`v=1`$. The formula includes failed shots through $`f_N=0`$ and charges all $`N`$ probes on every shot.
 
+For independent erasure at rate $`\lambda/N`$, the [weak-erasure analysis](weak-erasure.md) determines which charge distributions are forced by the optimum and what that implies for estimating a phase on the full circle.
+
 The [unequal dual-rail result](unequal-rail-loss.md) treats state-dependent survival in the same parallel phase task. Its two lost-charge counts replace the state-independent loss-count law.

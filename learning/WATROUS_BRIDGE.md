@@ -38,3 +38,9 @@ Apply the operator-sum representation from §2.2.2 to a diagonal survivor operat
 
 The [model](../science/model.md) fixes the single-exposure protocol, the position flag and the local objective. The [optimal probe](../science/optimal-probe.md) supplies the finite bound and its attaining measurement. The [milestone map](MILESTONES.md) follows these dependencies in order.
 
+
+## From a local test to an estimate on the circle
+
+Use the Born rule from §§2.3.1–2.3.2 twice. In the [four-sensor example](WORKED_EXAMPLE.md#what-if-the-phase-is-completely-unknown), local derivatives give information four, but equality of the density matrices at opposite phases makes a global ambiguity unavoidable. For the [continuous phase measurement](../science/global-phase.md#a-receiver-for-both-tasks), integrate the positive effects over a complete period. The distinct integer charge differences eliminate every off-diagonal term in this integral. Weighting instead by the cosine of the error keeps only the first off-diagonals. This is why neighboring excitation numbers matter.
+
+The probability language of §1.2.2 helps explain the next step. When the expected loss stays fixed, each finite sample size continues to occur in the limit. A probe nearly maximizing local QFI must keep the same sampling estimator optimal at every such size. Its posterior means determine all moments of the limiting charge fraction. The [threshold proof](../science/weak-erasure.md) develops the additional analysis needed to compare this distribution with the global cost. In particular, bounded scaled risk forces a charge amplitude vanishing at both ends with finite integrated squared slope.

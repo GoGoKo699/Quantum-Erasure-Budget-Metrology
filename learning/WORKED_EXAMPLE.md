@@ -59,3 +59,14 @@ In the universal bound, grant the receiver the value $`K\in\{0,1\}`$ of the lost
 
 For this particular probe, condition on $`K=0`$ to obtain equal weights at $`W=0,2`$. Condition on $`K=1`$ to obtain equal weights at $`W=2,4`$. Their posterior means equal $`1+2K`$ and their variances are both one. The survivor-parity measurement realizes the same conditioning in the physical experiment. The [general proof and construction](../science/optimal-probe.md) extend this reasoning to larger erasure budgets.
 
+
+## What if the phase is completely unknown?
+
+Every charge in the prepared state is even. Thus phase $`\theta`$ and phase $`\theta+\pi`$ produce exactly the same state, even before erasure. For any reported angle $`\phi`$, the two costs add to four.
+
+```math
+4\sin^2\frac{\phi-\theta}{2}
++4\sin^2\frac{\phi-\theta-\pi}{2}=4 .
+```
+
+The two true angles give identical outcome probabilities, so at least one has expected cost at least two. Guessing uniformly reaches two for every angle. The locally optimal measurement has no way to resolve this ambiguity. Using adjacent charges instead gives [optimal global cost](../science/global-phase.md#four-sensors-with-one-erasure) $`0.3825868172\ldots`$ at the same sensor and loss budgets.

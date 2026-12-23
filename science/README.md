@@ -7,6 +7,10 @@ The problem is to estimate a common phase in one parallel interrogation after lo
 3. [Loss-count distributions](loss-distributions.md) gives one probe family that is optimal after averaging with a known law of loss counts.
 4. [Protected memory](memory.md) proves when a growing protected register is necessary for exact optimality and gives examples where receiver-only readout attains the full information.
 5. [Unequal dual-rail loss](unequal-rail-loss.md) gives the exact finite optimum for state-dependent survival and compares raw loss, terminal filtering and coherent return.
+6. [Full-circle phase estimation](global-phase.md) gives an exact pair of finite bounds on one preparation. Neighboring charge amplitudes determine the global cost, while conditional charge variance controls local sensitivity.
+7. [Weak erasure](weak-erasure.md) shows why every asymptotically QFI-optimal preparation has the same limiting charge law. Its behavior at the edges determines when the two goals can coexist. The proof also constructs a receiver without protected memory.
+
+For a quick contrast between the two objectives, start with [four sensors](global-phase.md#four-sensors-with-one-erasure). For independent losses of probability $`\lambda/N`$, go from [random counts](loss-distributions.md) to [the transition](weak-erasure.md#the-transition).
 
 The [related-work account](../references/RELATED_WORK.md) traces the finite-population statistical ingredient, optical conditional-variance bounds, earlier erasure-tolerant probe families, and the closest exact phase-programming result. The [four-sensor example](../learning/WORKED_EXAMPLE.md) is a short route from loss to readout.
 
