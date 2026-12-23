@@ -35,7 +35,7 @@ R &\ge C_N(q)=\sum_{j=-1}^{N}\|z_{j+1}-z_j\|^2\\
 \end{aligned}
 ```
 
-The two terms in the risk bound measure variations in the charge amplitudes and information that escaped to the loss environment. Thus any constraint on one performance measure can be imposed in optimizing the other by varying just $`q`$. The isolated global optimum needs **no protected register**. It is $`2-\lambda_{\max}(A)`$, with $`A`$ real symmetric tridiagonal, zero diagonal and $`A_{j,j+1}=\langle e_j,e_{j+1}\rangle`$. Indeed $`C_N(q)=2-u^\mathsf{T}Au`$, and taking absolute values can only increase the Rayleigh quotient. For independent loss this matrix is the [two-mode optical matrix](../references/RELATED_WORK.md#global-phase-estimation) of Kołodyński and Demkowicz-Dobrzański.
+The two terms in the risk bound measure variations in the charge amplitudes and information that escaped to the loss environment. Thus one can minimize risk subject to a lower bound on local Fisher information, or maximize local Fisher information subject to an upper bound on risk, by varying just $`q`$. The isolated global optimum needs **no protected register**. It is $`2-\lambda_{\max}(A)`$, with $`A`$ real symmetric tridiagonal, zero diagonal and $`A_{j,j+1}=\langle e_j,e_{j+1}\rangle`$. Indeed $`C_N(q)=2-u^\mathsf{T}Au`$, and taking absolute values can only increase the Rayleigh quotient. For independent loss this matrix is the [two-mode optical matrix](../references/RELATED_WORK.md#global-phase-estimation) of Kołodyński and Demkowicz-Dobrzański.
 
 ## Converse for arbitrary probes
 
