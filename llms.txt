@@ -27,3 +27,7 @@
 
 The QFI concerns a nominal phase. The full-circle criterion is the worst-phase mean squared chord distance. A common preparation can use a different readout for each task. The protected register is counted by its Hilbert-space dimension. In the converse, granting erased bits only enlarges the available information. The tagged receiver reads its encoded syndrome. The untagged receiver can operate on the survivors alone.
 
+## Fixed loss counts permit both kinds of precision
+
+- [Model and proof](science/extension.md) — Every fixed positive erasure count admits a symmetric probe without protected memory that approaches optimal local QFI and achieves order 1/N² global risk under separate readouts.
+- [Finite check](verification/check_extension.py)

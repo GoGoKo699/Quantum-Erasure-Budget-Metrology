@@ -19,6 +19,10 @@ For **30 sensors and three erasures**, the protocol with a four-level protected 
 | A fixed number of survivors | If at least two sensors survive, exact attainment requires a protected register whose dimension grows linearly with the initial sensor count. |
 | Three sensors with independent erasures | At loss probability one half, one protected qubit is necessary and sufficient to attain the optimal QFI, approximately 1.77492. |
 
+## A fixed loss count changes the global answer
+
+For every fixed positive number of announced erasures, one symmetric probe without protected storage approaches the best local Fisher information and achieves order 1/N² full-circle risk with a different readout. Already at one loss this differs from independent erasure of mean one. The [finite-moment construction](science/extension.md) explains why and gives an explicit one-loss profile. See the [mixed-state check](verification/check_extension.py).
+
 ## Can the same probe locate a completely unknown phase?
 
 A probe can respond sharply to small phase changes yet give exactly the same output at opposite points on the circle. With four sensors and one erasure, the [parity example](learning/WORKED_EXAMPLE.md) reaches the best local sensitivity but has full-circle risk two, the same as a uniform guess. A different probe achieves risk $`0.3825868172\ldots`$.
@@ -63,4 +67,3 @@ Local QFI measures sensitivity around a chosen nominal phase. Global risk is the
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).
-

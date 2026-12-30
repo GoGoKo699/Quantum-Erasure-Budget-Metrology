@@ -14,3 +14,6 @@ For a quick contrast between the two objectives, start with [four sensors](globa
 
 The [related-work account](../references/RELATED_WORK.md) traces the finite-population statistical ingredient, optical conditional-variance bounds, earlier erasure-tolerant probe families, and the closest exact phase-programming result. The [four-sensor example](../learning/WORKED_EXAMPLE.md) is a short route from loss to readout.
 
+## [Fixed loss counts permit both kinds of precision](extension.md)
+
+Every fixed positive erasure count admits a symmetric probe without protected memory that approaches optimal local QFI and achieves order 1/N² global risk under separate readouts.

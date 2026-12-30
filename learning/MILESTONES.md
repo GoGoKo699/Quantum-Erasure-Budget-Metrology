@@ -41,3 +41,9 @@ The first 12 milestones connect state, channel, measurement and sampling concept
 | M28 | Why does one global measurement work for all loss branches? | Derive the neighboring-amplitude bound and see why a common covariant measurement attains it without learning the erased charge. | M10, M19–M21, M27 | [Global measurement](../science/global-phase.md#a-receiver-for-both-tasks) |
 | M29 | What does approaching the local optimum force on the preparation? | At fixed expected loss, take the Poisson count limit and recover every moment of the charge fraction from posterior means. Distinguish this argument from finite exact equality. | M17, M18, M25 | [Limiting distribution](../science/weak-erasure.md#which-distribution-does-local-optimality-force) and [Exact equality](../science/weak-erasure.md#what-exact-local-equality-costs) |
 | M30 | When can one probe perform both tasks? | Test the square-root density at both edges, explain failure at the threshold and use the overlap midpoint identity to remove protected storage at leading order. Distinguish the global rate from its best constant. | M25, M27–M29 | [Edge obstruction](../science/weak-erasure.md#the-obstruction-at-the-edges) and [Untagged receiver](../science/weak-erasure.md#removing-protected-memory) |
+
+## Apply the final milestone
+
+Normalize the squared profile proportional to x²(1−x)² times the fifth power of the absolute value of 2x−1. Find the law of (2x−1)² and the three branch means after one erasure. Explain which of these means would be missed by measuring the lost charge.
+
+[Compare with the derivation](../science/extension.md) · [Reproduce a finite case](../verification/check_extension.py)
