@@ -28,3 +28,6 @@ Run the [unequal-loss verifier](verify_unequal_rail_loss.py) separately with `py
 
 The finite checks test the prepared states and formulas. General optimality follows from the [fixed-count proof](../science/optimal-probe.md), [random-count proof](../science/loss-distributions.md), the [memory converse](../science/memory.md), and the [unequal-rail proof](../science/unequal-rail-loss.md).
 
+## [Fixed loss counts permit both kinds of precision](../science/extension.md)
+
+Run `python3 verification/check_extension.py` from the repository root with Python 3.11 and numpy. Successful execution ends without an assertion failure. The finite examples exercise the calculation under the assumptions on the linked page. The general conclusion uses the proof there.
