@@ -64,6 +64,12 @@ The [verification guide](verification/README.md) records the test ranges, output
 
 Local QFI measures sensitivity around a chosen nominal phase. Global risk is the worst-phase expected cost $`4\sin^2((\hat\theta-\theta)/2)`$ over the circle. Both use one exposure per sensor and ideal joint preparation and readout. For losses at arbitrary known positions, neither the content of the erased qubits nor a measurement of their environment is available.
 
+## One probe for every loss count
+
+A single symmetric probe with no protected storage and a single phase readout attain the optimal risk order for every announced erasure count, including counts approaching the full array size.
+
+[Proof and scope](science/unknown-count.md) · [Reproduce the calculation](verification/README.md#unknown-count)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).

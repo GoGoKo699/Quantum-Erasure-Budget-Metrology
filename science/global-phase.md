@@ -86,3 +86,7 @@ For $`N=4,t=1`$, the off-diagonal weights are
 The optimum is $`0.3825868172\ldots`$, slightly above the lossless three-sensor risk $`2-2\cos(\pi/5)=0.3819660113\ldots`$. By contrast, the even-charge probe in the [local example](../learning/WORKED_EXAMPLE.md) attains local QFI four but has global risk two. It cannot distinguish phases separated by $`\pi`$.
 
 The [weak-erasure theorem](weak-erasure.md) asks when this conflict persists even if the preparation is free to approach the local optimum gradually.
+
+## One probe for every loss count
+
+A single symmetric probe with no protected storage and a single phase readout attain the optimal risk order for every announced erasure count, including counts approaching the full array size. See the [derivation and assumptions](unknown-count.md).

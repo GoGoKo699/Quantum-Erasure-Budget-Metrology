@@ -47,3 +47,9 @@ The first 12 milestones connect state, channel, measurement and sampling concept
 Normalize the squared profile proportional to x²(1−x)² times the fifth power of the absolute value of 2x−1. Find the law of (2x−1)² and the three branch means after one erasure. Explain which of these means would be missed by measuring the lost charge.
 
 [Compare with the derivation](../science/extension.md) · [Reproduce a finite case](../verification/check_extension.py)
+
+## One probe for every loss count
+
+Erase all but one qubit of a symmetric tent-shaped probe. Which two neighboring charges can still have the same lost charge? Explain why their coherence matters for global loss.
+
+[Starting result](../science/global-phase.md) · [Solution](../science/unknown-count.md) · [Finite example](../verification/check_unknown_count.py)
