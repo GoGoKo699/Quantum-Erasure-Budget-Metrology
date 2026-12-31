@@ -31,3 +31,31 @@ The finite checks test the prepared states and formulas. General optimality foll
 ## [Fixed loss counts permit both kinds of precision](../science/extension.md)
 
 Run `python3 verification/check_extension.py` from the repository root with Python 3.11 and numpy. Successful execution ends without an assertion failure. The finite examples exercise the calculation under the assumptions on the linked page. The general conclusion uses the proof there.
+
+## unknown-count
+
+[Proof](../science/unknown-count.md) · [Script](check_unknown_count.py)
+
+Eight-qubit Dicke tent and all nine erasure counts. The survivor phase readout is canonical. Build the computational-basis vector, trace erased strings, then integrate the canonical readout density. Compare to the adjacent hypergeometric expression. A 1024-point shifted grid is exact for the low-degree cost-density polynomial in exact arithmetic. The 1e-11 allowance covers floating arithmetic. The Fisher quadrature is a diagnostic.
+
+Run with Python 3.11 or later and NumPy at the repository root, keeping assertions enabled.
+
+```bash
+python3 verification/check_unknown_count.py
+```
+
+Expected output follows.
+
+```text
+0 0.666666667 1.333333333
+1 0.677293738 1.297398014
+2 0.691402821 1.253987908
+3 0.711165785 1.199064598
+4 0.743760083 1.123028519
+5 0.8078401 0.978909792
+6 0.945907447 0.717800443
+7 1.254644008 0.333333333
+8 2.0 0.0
+```
+
+Finite charge and count comparison. The simultaneous rate follows from the uniform hypergeometric bound and the average Fisher converse, including access to a protected register on the converse side.

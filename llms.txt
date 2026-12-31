@@ -31,3 +31,8 @@ The QFI concerns a nominal phase. The full-circle criterion is the worst-phase m
 
 - [Model and proof](science/extension.md) — Every fixed positive erasure count admits a symmetric probe without protected memory that approaches optimal local QFI and achieves order 1/N² global risk under separate readouts.
 - [Finite check](verification/check_extension.py)
+
+## One probe for every loss count
+
+- [Argument and assumptions](science/unknown-count.md) — A single symmetric probe with no protected storage and a single phase readout attain the optimal risk order for every announced erasure count, including counts approaching the full array size.
+- [Finite example](verification/check_unknown_count.py) — Finite charge and count comparison. The simultaneous rate follows from the uniform hypergeometric bound and the average Fisher converse, including access to a protected register on the converse side.

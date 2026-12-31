@@ -17,3 +17,7 @@ The [related-work account](../references/RELATED_WORK.md) traces the finite-popu
 ## [Fixed loss counts permit both kinds of precision](extension.md)
 
 Every fixed positive erasure count admits a symmetric probe without protected memory that approaches optimal local QFI and achieves order 1/N² global risk under separate readouts.
+
+## One probe for every loss count
+
+A single symmetric probe with no protected storage and a single phase readout attain the optimal risk order for every announced erasure count, including counts approaching the full array size. [Proof](unknown-count.md) · [Calculation](../verification/check_unknown_count.py)
